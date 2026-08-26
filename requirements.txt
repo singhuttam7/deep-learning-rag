@@ -1,0 +1,47 @@
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Mistral AI
+langchain-mistralai
+mistralai
+
+# Embedding Models
+langchain-huggingface
+sentence-transformers
+
+# Vector Databases
+faiss-cpu
+chromadb
+
+# Document Loaders
+pypdf
+pymupdf
+docx2txt
+unstructured
+
+# Environment Variables
+python-dotenv
+
+# Structured Output and Data Validation
+pydantic
+
+# Data Handling
+numpy
+pandas
+
+# HTTP Requests
+requests
+httpx
+
+# Beautiful Terminal Output
+rich
+colorama
+
+# JSON and YAML Support
+pyyaml
+
+# Token Counting
+tiktoken
